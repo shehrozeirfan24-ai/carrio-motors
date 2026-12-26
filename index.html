@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Discover exceptional luxury, performance and family vehicles at Carrio Motors. Find your next car with a dealership experience that puts you first.">
+  <title>Carrio Motors — A better way to drive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-topline">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span><i class="bi bi-geo-alt me-1"></i> Your destination for exceptional motoring</span>
+      <span><i class="bi bi-clock me-1"></i><time id="live-clock">Local time loading…</time></span>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-xl navbar-dark fixed-top" id="site-nav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#home" aria-label="Carrio Motors home">
+        <span class="brand-mark"><i class="bi bi-speedometer2"></i></span>
+        <span class="brand-wordmark">CARRIO <small>MOTORS</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-xl-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#brands">Brands</a></li>
+          <li class="nav-item"><a class="nav-link" href="#performance">Performance</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cars">Cars</a></li>
+          <li class="nav-item"><a class="nav-link" href="#warranty">Warranty</a></li>
+          <li class="nav-item"><a class="nav-link" href="#finance">Finance</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="visit-counter ms-xl-3" title="Visits from this browser">
+          <i class="bi bi-eye"></i><span id="visitor-count">0</span><span class="counter-label"> visits</span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero-section" id="home" aria-label="Featured vehicles">
+      <div id="heroCarousel" class="carousel slide carousel-fade h-100" data-bs-ride="carousel" data-bs-interval="6500">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner h-100">
+          <div class="carousel-item active h-100">
+            <div class="hero-image hero-image-one"></div>
+            <div class="hero-content container">
+              <p class="eyebrow hero-enter">THE ART OF THE DRIVE</p>
+              <h1 class="hero-enter hero-delay-one">DRIVE YOUR<br><span>DREAM.</span></h1>
+              <p class="hero-subtitle hero-enter hero-delay-two">Experience luxury. Feel performance. Own excellence.</p>
+              <div class="hero-actions hero-enter hero-delay-three">
+                <a href="#cars" class="btn btn-gold">Explore cars <i class="bi bi-arrow-up-right ms-2"></i></a>
+                <a href="#about" class="btn btn-outline-light">Discover Carrio</a>
+              </div>
+              <div class="hero-note"><span>01</span><span class="hero-note-line"></span><span>CURATED FOR YOU</span></div>
+            </div>
+          </div>
+          <div class="carousel-item h-100">
+            <div class="hero-image hero-image-two"></div>
+            <div class="hero-content container">
+              <p class="eyebrow">REFINEMENT, REDEFINED</p>
+              <h2>ARRIVE<br><span>DIFFERENT.</span></h2>
+              <p class="hero-subtitle">A considered collection. An unmistakable experience.</p>
+              <div class="hero-actions"><a href="#brands" class="btn btn-gold">Explore our brands <i class="bi bi-arrow-up-right ms-2"></i></a></div>
+              <div class="hero-note"><span>02</span><span class="hero-note-line"></span><span>THE CARRIO DIFFERENCE</span></div>
+            </div>
+          </div>
+          <div class="carousel-item h-100">
+            <div class="hero-image hero-image-three"></div>
+            <div class="hero-content container">
+              <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+              <h2>MADE FOR<br><span>THE MOMENT.</span></h2>
+              <p class="hero-subtitle">Find the car that feels like it was always yours.</p>
+              <div class="hero-actions"><a href="#contact" class="btn btn-gold">Talk to our team <i class="bi bi-arrow-up-right ms-2"></i></a></div>
+              <div class="hero-note"><span>03</span><span class="hero-note-line"></span><span>PERSONAL SERVICE, ALWAYS</span></div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous slide"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next slide"><span class="carousel-control-next-icon"></span></button>
+      </div>
+      <a href="#brands" class="hero-scroll" aria-label="Scroll to brands"><span></span>SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-padding brands-section" id="brands">
+      <div class="container">
+        <div class="section-heading text-center reveal">
+          <p class="eyebrow">A WORLD OF EXCELLENCE</p>
+          <h2>Marques with <span>meaning.</span></h2>
+          <p>Eight remarkable names. One place to find the one that feels right.</p>
+        </div>
+        <div class="row g-3 g-md-4 mt-4">
+          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem bmw-emblem">BMW</div><h3>BMW</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem audi-emblem">AUDI</div><h3>Audi</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem mercedes-emblem"><i class="bi bi-stars"></i></div><h3>Mercedes-Benz</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem">HYUNDAI</div><h3>Hyundai</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem jeep-emblem">Jeep</div><h3>Jeep</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem suzuki-emblem">SUZUKI</div><h3>Suzuki</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem kia-emblem">KИ</div><h3>Kia</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem mg-emblem">MG</div><h3>MG</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding performance-section" id="performance">
+      <div class="container">
+        <div class="section-heading d-flex flex-column flex-md-row justify-content-between align-items-md-end reveal">
+          <div><p class="eyebrow">FIND YOUR KIND OF DRIVE</p><h2>Made for <span>your road.</span></h2></div>
+          <p class="heading-side-copy">From open-road exhilaration to the everyday, discover a car category that fits your life.</p>
+        </div>
+        <div class="row g-3 g-lg-4 mt-4">
+          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-luxury" href="#cars"><span class="category-index">01 / REFINED</span><h3>Luxury<br>cars</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-sports" href="#cars"><span class="category-index">02 / UNLEASHED</span><h3>Sports<br>cars</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-suv" href="#cars"><span class="category-index">03 / CAPABLE</span><h3>SUVs</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-family" href="#cars"><span class="category-index">04 / TOGETHER</span><h3>Family<br>cars</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding cars-section" id="cars">
+      <div class="container">
+        <div class="section-heading d-flex flex-column flex-md-row justify-content-between align-items-md-end reveal">
+          <div><p class="eyebrow">THE CARRIO SELECTION</p><h2>Considered <span>collection.</span></h2></div>
+          <a href="#contact" class="text-link">Speak with a specialist <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+        <div class="row g-4 mt-3">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="car-card">
+              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=85" alt="BMW luxury sedan on the road" loading="lazy"><span class="car-tag">EDITOR'S PICK</span></div>
+              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">BMW</p><h3>5 Series 530i</h3></div><span class="car-price">From $58,400</span></div><div class="car-specs"><span><i class="bi bi-fuel-pump"></i> 2.0L Turbo</span><span><i class="bi bi-speedometer"></i> 255 hp</span><span><i class="bi bi-gear"></i> Automatic</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="bmw530" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="car-card">
+              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1000&q=85" alt="Audi performance vehicle in dramatic light" loading="lazy"><span class="car-tag">PERFORMANCE</span></div>
+              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">AUDI</p><h3>RS 5 Sportback</h3></div><span class="car-price">From $79,900</span></div><div class="car-specs"><span><i class="bi bi-fuel-pump"></i> 2.9L V6</span><span><i class="bi bi-speedometer"></i> 444 hp</span><span><i class="bi bi-gear"></i> Tiptronic</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="audirs5" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="car-card">
+              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1000&q=85" alt="Mercedes-Benz premium car" loading="lazy"><span class="car-tag">NEW ARRIVAL</span></div>
+              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">MERCEDES-BENZ</p><h3>GLE 450 4MATIC</h3></div><span class="car-price">From $69,500</span></div><div class="car-specs"><span><i class="bi bi-fuel-pump"></i> 3.0L I6</span><span><i class="bi bi-speedometer"></i> 375 hp</span><span><i class="bi bi-gear"></i> 9G-TRONIC</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="mercedesgle" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="car-card">
+              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=85" alt="Jeep SUV ready for an outdoor adventure" loading="lazy"><span class="car-tag">GO FURTHER</span></div>
+              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">JEEP</p><h3>Grand Cherokee</h3></div><span class="car-price">From $40,800</span></div><div class="car-specs"><span><i class="bi bi-fuel-pump"></i> 3.6L V6</span><span><i class="bi bi-speedometer"></i> 293 hp</span><span><i class="bi bi-gear"></i> Automatic</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="jeepgrand" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="car-card">
+              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1000&q=85" alt="Chevrolet sports car in a studio" loading="lazy"><span class="car-tag">PURE THRILL</span></div>
+              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">CHEVROLET</p><h3>Corvette Stingray</h3></div><span class="car-price">From $68,300</span></div><div class="car-specs"><span><i class="bi bi-fuel-pump"></i> 6.2L V8</span><span><i class="bi bi-speedometer"></i> 490 hp</span><span><i class="bi bi-gear"></i> DCT</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="corvette" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="car-card">
+              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=1000&q=85" alt="Modern premium electric vehicle" loading="lazy"><span class="car-tag">ELECTRIC</span></div>
+              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">HYUNDAI</p><h3>IONIQ 5 Limited</h3></div><span class="car-price">From $52,600</span></div><div class="car-specs"><span><i class="bi bi-lightning-charge"></i> Electric</span><span><i class="bi bi-speedometer"></i> 320 hp</span><span><i class="bi bi-gear"></i> Single-speed</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="ioniq5" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="warranty-section section-padding" id="warranty">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5 reveal"><p class="eyebrow">CONFIDENCE COMES STANDARD</p><h2>Peace of mind,<br><span>built right in.</span></h2><p class="warranty-intro">The right coverage makes every mile feel better. Explore manufacturer-backed protection and ask our team to confirm the exact terms for your chosen vehicle.</p><a href="#contact" class="btn btn-gold">Explore your coverage <i class="bi bi-arrow-right ms-2"></i></a></div>
+          <div class="col-lg-7"><div class="row g-3">
+            <div class="col-sm-6 reveal"><article class="warranty-card"><span class="warranty-icon"><i class="bi bi-shield-check"></i></span><p class="car-make">BMW</p><h3>New vehicle limited warranty</h3><p>Typical new-vehicle coverage: 4 years / 50,000 miles. Confirm eligibility and terms with our team.</p><a href="#contact" class="text-link">Learn more <i class="bi bi-arrow-right"></i></a></article></div>
+            <div class="col-sm-6 reveal"><article class="warranty-card"><span class="warranty-icon"><i class="bi bi-shield-check"></i></span><p class="car-make">AUDI</p><h3>Factory-backed protection</h3><p>Typical new-vehicle coverage: 4 years / 50,000 miles. Ask us about vehicle-specific coverage.</p><a href="#contact" class="text-link">Learn more <i class="bi bi-arrow-right"></i></a></article></div>
+            <div class="col-sm-6 reveal"><article class="warranty-card"><span class="warranty-icon"><i class="bi bi-shield-check"></i></span><p class="car-make">MERCEDES-BENZ</p><h3>Assured from day one</h3><p>Typical new-vehicle coverage: 4 years / 50,000 miles. Terms vary by vehicle and model year.</p><a href="#contact" class="text-link">Learn more <i class="bi bi-arrow-right"></i></a></article></div>
+            <div class="col-sm-6 reveal"><article class="warranty-card"><span class="warranty-icon"><i class="bi bi-shield-check"></i></span><p class="car-make">HYUNDAI</p><h3>Industry-leading coverage</h3><p>Coverage varies across components, model years, and first-owner status. We'll help you understand it.</p><a href="#contact" class="text-link">Learn more <i class="bi bi-arrow-right"></i></a></article></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding finance-section" id="finance">
+      <div class="container">
+        <div class="section-heading text-center reveal"><p class="eyebrow">A PLAN THAT FITS</p><h2>Make it <span>yours.</span></h2><p>Flexible ways to get behind the wheel. Illustrative figures only; final terms depend on lender approval.</p></div>
+        <div class="row g-4 mt-3 justify-content-center">
+          <div class="col-md-6 col-lg-4 reveal"><article class="finance-card"><p class="eyebrow">THE CLASSIC</p><h3>Drive away</h3><div class="installment"><small>Illustrative from</small><strong>$689<span>/mo</span></strong></div><ul><li><i class="bi bi-check2"></i> Example down payment: $8,000</li><li><i class="bi bi-check2"></i> Example APR: 6.9%</li><li><i class="bi bi-check2"></i> Select luxury sedans</li></ul><a href="#contact" class="btn btn-outline-dark w-100">Explore this plan <i class="bi bi-arrow-right ms-1"></i></a></article></div>
+          <div class="col-md-6 col-lg-4 reveal"><article class="finance-card finance-featured"><span class="finance-badge">POPULAR CHOICE</span><p class="eyebrow">THE OPEN ROAD</p><h3>Room to roam</h3><div class="installment"><small>Illustrative from</small><strong>$829<span>/mo</span></strong></div><ul><li><i class="bi bi-check2"></i> Example down payment: $10,000</li><li><i class="bi bi-check2"></i> Example APR: 7.2%</li><li><i class="bi bi-check2"></i> SUVs & versatile favorites</li></ul><a href="#contact" class="btn btn-gold w-100">Explore this plan <i class="bi bi-arrow-right ms-1"></i></a></article></div>
+          <div class="col-md-6 col-lg-4 reveal"><article class="finance-card"><p class="eyebrow">THE NEXT CHAPTER</p><h3>Electrify your drive</h3><div class="installment"><small>Illustrative from</small><strong>$579<span>/mo</span></strong></div><ul><li><i class="bi bi-check2"></i> Example down payment: $7,500</li><li><i class="bi bi-check2"></i> Example APR: 5.9%</li><li><i class="bi bi-check2"></i> Select electric vehicles</li></ul><a href="#contact" class="btn btn-outline-dark w-100">Explore this plan <i class="bi bi-arrow-right ms-1"></i></a></article></div>
+        </div>
+        <p class="finance-disclaimer text-center">Examples are for illustration only, not an offer of credit. Actual payments, rates, eligibility, taxes and fees vary. All financing is subject to lender approval and applicable terms.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section section-padding" id="gallery">
+      <div class="container">
+        <div class="section-heading d-flex flex-column flex-md-row justify-content-between align-items-md-end reveal"><div><p class="eyebrow">A CLOSER LOOK</p><h2>Driven by <span>details.</span></h2></div><p class="heading-side-copy">A glimpse of the lines, places and moments that make the drive.</p></div>
+        <div class="gallery-grid mt-4">
+          <a href="#cars" class="gallery-item gallery-tall reveal"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85" alt="Silver Porsche sports car" loading="lazy"><span>PERFORMANCE, IN FORM</span></a>
+          <a href="#cars" class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85" alt="Luxury car detail" loading="lazy"><span>CRAFTED TO INSPIRE</span></a>
+          <a href="#cars" class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=900&q=85" alt="Elegant premium car" loading="lazy"><span>THE PERFECT ARRIVAL</span></a>
+          <a href="#cars" class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=85" alt="Automotive design in the city" loading="lazy"><span>MADE FOR THE MOMENT</span></a>
+          <a href="#cars" class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85" alt="Modern car driving on an open road" loading="lazy"><span>FIND YOUR OPEN ROAD</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-padding" id="about">
+      <div class="container"><div class="row align-items-center g-4">
+        <div class="col-lg-6 reveal"><div class="about-image"><img src="https://images.unsplash.com/photo-1562141961-b9d1d47e1094?auto=format&fit=crop&w=1200&q=85" alt="Premium automotive showroom" loading="lazy"><div class="experience-badge"><strong>YOUR DRIVE.</strong><span>OUR PASSION.</span></div></div></div>
+        <div class="col-lg-6 reveal"><p class="eyebrow">WELCOME TO CARRIO MOTORS</p><h2>Good cars.<br><span>Better people.</span></h2><p class="about-lead">Finding your next car should feel every bit as good as driving it.</p><p>At Carrio Motors, we bring an expertly selected range of exceptional vehicles together with honest advice and a genuinely personal experience. Whether you're choosing your first family SUV or searching for something extraordinary, our team is here to make every step feel simple.</p><p>From thoughtful introductions to tailored finance conversations and ongoing support, we're here for the whole journey—not just the handover.</p><div class="about-stats"><div><strong>8</strong><span>exceptional marques</span></div><div><strong>1:1</strong><span>personal guidance</span></div><div><strong>Always</strong><span>here when you need us</span></div></div><a href="#contact" class="text-link mt-4 d-inline-block">Meet your Carrio team <i class="bi bi-arrow-up-right"></i></a></div>
+      </div></div>
+    </section>
+
+    <section class="contact-section section-padding" id="contact">
+      <div class="container"><div class="row g-4">
+        <div class="col-lg-5 reveal"><p class="eyebrow">LET'S MAKE IT HAPPEN</p><h2>Your next drive<br><span>starts here.</span></h2><p class="contact-intro">Tell us what you're looking for. A real person from our team will be in touch to help you find the right fit.</p>
+          <div class="contact-detail"><i class="bi bi-geo-alt"></i><div><strong>Visit the showroom</strong><span>123 Motoring Avenue, Beverly Hills, CA 90210</span><button id="locate-me" class="location-button">Find directions from my location <i class="bi bi-arrow-up-right"></i></button><span id="location-result" class="location-result" aria-live="polite"></span></div></div>
+          <div class="contact-detail"><i class="bi bi-telephone"></i><div><strong>Call us</strong><a href="tel:+13105550184">+1 (310) 555-0184</a></div></div>
+          <div class="contact-detail"><i class="bi bi-envelope"></i><div><strong>Email us</strong><a href="mailto:hello@carriomotors.com">hello@carriomotors.com</a></div></div>
+          <div class="contact-detail"><i class="bi bi-clock"></i><div><strong>Showroom hours</strong><span>Mon–Sat, 9:00 am–6:00 pm · Sunday by appointment</span></div></div>
+        </div>
+        <div class="col-lg-7 reveal"><form class="contact-form" id="contact-form" novalidate>
+          <h3>How can we help?</h3><p>Fields marked with * are required.</p>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="contact-name" class="form-label">Full name *</label><input type="text" class="form-control" id="contact-name" name="name" autocomplete="name" required minlength="2"><div class="invalid-feedback">Please enter your name (at least 2 characters).</div></div>
+            <div class="col-md-6"><label for="contact-email" class="form-label">Email address *</label><input type="email" class="form-control" id="contact-email" name="email" autocomplete="email" required><div class="invalid-feedback">Please enter a valid email address.</div></div>
+            <div class="col-12"><label for="contact-phone" class="form-label">Phone number</label><input type="tel" class="form-control" id="contact-phone" name="phone" autocomplete="tel" pattern="[0-9+().\-\s]{7,20}"><div class="invalid-feedback">Please enter a valid phone number.</div></div>
+            <div class="col-12"><label for="contact-message" class="form-label">What are you looking for? *</label><textarea class="form-control" id="contact-message" name="message" rows="4" required minlength="10"></textarea><div class="invalid-feedback">Please add a little more detail (at least 10 characters).</div></div>
+            <div class="col-12"><button type="submit" class="btn btn-gold">Send your enquiry <i class="bi bi-arrow-up-right ms-2"></i></button></div>
+          </div>
+          <div class="form-feedback alert alert-success mt-3 mb-0" id="form-feedback" role="status" aria-live="polite" hidden>Thank you for your enquiry. Your email app will open so you can send it to our team.</div>
+        </form></div>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 footer-main">
+        <div class="col-lg-4"><a class="navbar-brand footer-brand" href="#home"><span class="brand-mark"><i class="bi bi-speedometer2"></i></span><span class="brand-wordmark">CARRIO <small>MOTORS</small></span></a><p class="footer-about">A more considered way to find your next car. Exceptional vehicles, honest advice, and people who care about the drive.</p><div class="social-links"><a href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="https://www.facebook.com/" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="https://www.youtube.com/" aria-label="YouTube"><i class="bi bi-youtube"></i></a><a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></div></div>
+        <div class="col-6 col-lg-2"><h3>Explore</h3><ul class="footer-links"><li><a href="#brands">Our brands</a></li><li><a href="#performance">Find your drive</a></li><li><a href="#cars">Our collection</a></li><li><a href="#warranty">Warranty</a></li><li><a href="#finance">Finance</a></li></ul></div>
+        <div class="col-6 col-lg-2"><h3>Discover</h3><ul class="footer-links"><li><a href="#gallery">Gallery</a></li><li><a href="#about">Our story</a></li><li><a href="#contact">Contact us</a></li></ul></div>
+        <div class="col-lg-4"><h3>Come say hello</h3><ul class="footer-contact"><li><i class="bi bi-geo-alt"></i> 123 Motoring Avenue, Beverly Hills, CA 90210</li><li><i class="bi bi-telephone"></i> <a href="tel:+13105550184">+1 (310) 555-0184</a></li><li><i class="bi bi-envelope"></i> <a href="mailto:hello@carriomotors.com">hello@carriomotors.com</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="current-year"></span> Carrio Motors. All rights reserved.</span><a href="#home">Back to top <i class="bi bi-arrow-up"></i></a></div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <div class="modal fade" id="carModal" tabindex="-1" aria-labelledby="carModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content car-modal-content">
+      <div class="modal-header"><div><p class="eyebrow mb-1" id="car-modal-make">CARRIO SELECT</p><h2 class="modal-title" id="carModalTitle">Vehicle details</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body"><div class="row g-4"><div class="col-md-6"><img id="car-modal-image" class="modal-car-image" alt=""><p id="car-modal-description" class="mt-3 mb-0"></p></div><div class="col-md-6"><p class="modal-price" id="car-modal-price"></p><h3 class="modal-spec-heading">Specifications</h3><dl class="modal-specs" id="car-modal-specs"></dl><h3 class="modal-spec-heading">Features</h3><ul class="modal-features" id="car-modal-features"></ul><p class="dealer-location"><i class="bi bi-geo-alt me-1"></i> Available to view at Carrio Motors, Beverly Hills, CA.</p><a href="#contact" class="btn btn-gold w-100" data-bs-dismiss="modal">Enquire about this car <i class="bi bi-arrow-up-right ms-1"></i></a></div></div></div>
+    </div></div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
