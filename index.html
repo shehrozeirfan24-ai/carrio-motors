@@ -56,6 +56,7 @@
           <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
           <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
           <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
         </div>
         <div class="carousel-inner h-100">
           <div class="carousel-item active h-100">
@@ -91,6 +92,16 @@
               <div class="hero-note"><span>03</span><span class="hero-note-line"></span><span>PERSONAL SERVICE, ALWAYS</span></div>
             </div>
           </div>
+          <div class="carousel-item h-100">
+            <div class="hero-image hero-image-four"></div>
+            <div class="hero-content container">
+              <p class="eyebrow">ENGINEERED TO MOVE YOU</p>
+              <h2>FEEL THE<br><span>EXTRAORDINARY.</span></h2>
+              <p class="hero-subtitle">A Porsche experience, selected with you in mind.</p>
+              <div class="hero-actions"><a href="#cars" class="btn btn-gold">Find your Porsche <i class="bi bi-arrow-up-right ms-2"></i></a></div>
+              <div class="hero-note"><span>04</span><span class="hero-note-line"></span><span>BUILT AROUND THE DRIVE</span></div>
+            </div>
+          </div>
         </div>
         <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous slide"><span class="carousel-control-prev-icon"></span></button>
         <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next slide"><span class="carousel-control-next-icon"></span></button>
@@ -105,15 +116,8 @@
           <h2>Marques with <span>meaning.</span></h2>
           <p>Eight remarkable names. One place to find the one that feels right.</p>
         </div>
-        <div class="row g-3 g-md-4 mt-4">
-          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem bmw-emblem">BMW</div><h3>BMW</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
-          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem audi-emblem">AUDI</div><h3>Audi</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
-          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem mercedes-emblem"><i class="bi bi-stars"></i></div><h3>Mercedes-Benz</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
-          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem">HYUNDAI</div><h3>Hyundai</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
-          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem jeep-emblem">Jeep</div><h3>Jeep</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
-          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem suzuki-emblem">SUZUKI</div><h3>Suzuki</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
-          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem kia-emblem">KИ</div><h3>Kia</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
-          <div class="col-6 col-md-4 col-lg-3 reveal"><article class="brand-card"><div class="brand-emblem mg-emblem">MG</div><h3>MG</h3><a href="#cars" class="text-link">Explore range <i class="bi bi-arrow-right"></i></a></article></div>
+        <div class="row g-3 g-md-4 mt-4" id="brands-list" aria-live="polite">
+          <div class="col-12 text-center content-loading"><span class="spinner-border spinner-border-sm me-2" role="status"></span>Loading marques…</div>
         </div>
       </div>
     </section>
@@ -125,10 +129,10 @@
           <p class="heading-side-copy">From open-road exhilaration to the everyday, discover a car category that fits your life.</p>
         </div>
         <div class="row g-3 g-lg-4 mt-4">
-          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-luxury" href="#cars"><span class="category-index">01 / REFINED</span><h3>Luxury<br>cars</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
-          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-sports" href="#cars"><span class="category-index">02 / UNLEASHED</span><h3>Sports<br>cars</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
-          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-suv" href="#cars"><span class="category-index">03 / CAPABLE</span><h3>SUVs</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
-          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-family" href="#cars"><span class="category-index">04 / TOGETHER</span><h3>Family<br>cars</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-luxury" data-car-category="Luxury" href="#cars"><span class="category-index">01 / REFINED</span><h3>Luxury<br>cars</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-sports" data-car-category="Sports" href="#cars"><span class="category-index">02 / UNLEASHED</span><h3>Sports<br>cars</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-suv" data-car-category="SUV" href="#cars"><span class="category-index">03 / CAPABLE</span><h3>SUVs</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-lg-3 reveal"><a class="category-card category-family" data-car-category="Family" href="#cars"><span class="category-index">04 / TOGETHER</span><h3>Family<br>cars</h3><span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
         </div>
       </div>
     </section>
@@ -139,43 +143,14 @@
           <div><p class="eyebrow">THE CARRIO SELECTION</p><h2>Considered <span>collection.</span></h2></div>
           <a href="#contact" class="text-link">Speak with a specialist <i class="bi bi-arrow-up-right"></i></a>
         </div>
-        <div class="row g-4 mt-3">
-          <div class="col-md-6 col-lg-4 reveal">
-            <article class="car-card">
-              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=85" alt="BMW luxury sedan on the road" loading="lazy"><span class="car-tag">EDITOR'S PICK</span></div>
-              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">BMW</p><h3>5 Series 530i</h3></div><span class="car-price">From $58,400</span></div><div class="car-specs"><span><i class="bi bi-fuel-pump"></i> 2.0L Turbo</span><span><i class="bi bi-speedometer"></i> 255 hp</span><span><i class="bi bi-gear"></i> Automatic</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="bmw530" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4 reveal">
-            <article class="car-card">
-              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1000&q=85" alt="Audi performance vehicle in dramatic light" loading="lazy"><span class="car-tag">PERFORMANCE</span></div>
-              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">AUDI</p><h3>RS 5 Sportback</h3></div><span class="car-price">From $79,900</span></div><div class="car-specs"><span><i class="bi bi-fuel-pump"></i> 2.9L V6</span><span><i class="bi bi-speedometer"></i> 444 hp</span><span><i class="bi bi-gear"></i> Tiptronic</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="audirs5" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4 reveal">
-            <article class="car-card">
-              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1000&q=85" alt="Mercedes-Benz premium car" loading="lazy"><span class="car-tag">NEW ARRIVAL</span></div>
-              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">MERCEDES-BENZ</p><h3>GLE 450 4MATIC</h3></div><span class="car-price">From $69,500</span></div><div class="car-specs"><span><i class="bi bi-fuel-pump"></i> 3.0L I6</span><span><i class="bi bi-speedometer"></i> 375 hp</span><span><i class="bi bi-gear"></i> 9G-TRONIC</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="mercedesgle" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4 reveal">
-            <article class="car-card">
-              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=85" alt="Jeep SUV ready for an outdoor adventure" loading="lazy"><span class="car-tag">GO FURTHER</span></div>
-              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">JEEP</p><h3>Grand Cherokee</h3></div><span class="car-price">From $40,800</span></div><div class="car-specs"><span><i class="bi bi-fuel-pump"></i> 3.6L V6</span><span><i class="bi bi-speedometer"></i> 293 hp</span><span><i class="bi bi-gear"></i> Automatic</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="jeepgrand" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4 reveal">
-            <article class="car-card">
-              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1000&q=85" alt="Chevrolet sports car in a studio" loading="lazy"><span class="car-tag">PURE THRILL</span></div>
-              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">CHEVROLET</p><h3>Corvette Stingray</h3></div><span class="car-price">From $68,300</span></div><div class="car-specs"><span><i class="bi bi-fuel-pump"></i> 6.2L V8</span><span><i class="bi bi-speedometer"></i> 490 hp</span><span><i class="bi bi-gear"></i> DCT</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="corvette" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
-            </article>
-          </div>
-          <div class="col-md-6 col-lg-4 reveal">
-            <article class="car-card">
-              <div class="car-image-wrap"><img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=1000&q=85" alt="Modern premium electric vehicle" loading="lazy"><span class="car-tag">ELECTRIC</span></div>
-              <div class="car-card-body"><div class="d-flex justify-content-between align-items-start"><div><p class="car-make">HYUNDAI</p><h3>IONIQ 5 Limited</h3></div><span class="car-price">From $52,600</span></div><div class="car-specs"><span><i class="bi bi-lightning-charge"></i> Electric</span><span><i class="bi bi-speedometer"></i> 320 hp</span><span><i class="bi bi-gear"></i> Single-speed</span></div><button class="btn btn-outline-dark w-100 car-details-btn" data-car-id="ioniq5" data-bs-toggle="modal" data-bs-target="#carModal">View details <i class="bi bi-arrow-up-right ms-1"></i></button></div>
-            </article>
-          </div>
+        <div class="car-tools row g-3 mt-3 reveal">
+          <div class="col-lg-5"><label class="visually-hidden" for="car-search">Search cars</label><div class="input-group"><span class="input-group-text"><i class="bi bi-search"></i></span><input id="car-search" class="form-control" type="search" placeholder="Search make or model…" autocomplete="off"><button id="clear-car-search" class="btn btn-outline-secondary" type="button" aria-label="Clear search"><i class="bi bi-x-lg"></i></button></div></div>
+          <div class="col-sm-6 col-lg-3"><label class="visually-hidden" for="brand-filter">Filter by brand</label><select id="brand-filter" class="form-select"><option value="">All brands</option></select></div>
+          <div class="col-sm-6 col-lg-4"><label class="visually-hidden" for="category-filter">Filter by category</label><select id="category-filter" class="form-select"><option value="">All categories</option><option value="Luxury">Luxury cars</option><option value="Sports">Sports cars</option><option value="SUV">SUVs</option><option value="Family">Family cars</option></select></div>
+        </div>
+        <div id="car-results-status" class="content-status" role="status" aria-live="polite"></div>
+        <div class="row g-4 mt-1" id="car-list" aria-live="polite">
+          <div class="col-12 text-center content-loading"><span class="spinner-border spinner-border-sm me-2" role="status"></span>Loading our collection…</div>
         </div>
       </div>
     </section>
@@ -184,11 +159,8 @@
       <div class="container">
         <div class="row align-items-center g-4">
           <div class="col-lg-5 reveal"><p class="eyebrow">CONFIDENCE COMES STANDARD</p><h2>Peace of mind,<br><span>built right in.</span></h2><p class="warranty-intro">The right coverage makes every mile feel better. Explore manufacturer-backed protection and ask our team to confirm the exact terms for your chosen vehicle.</p><a href="#contact" class="btn btn-gold">Explore your coverage <i class="bi bi-arrow-right ms-2"></i></a></div>
-          <div class="col-lg-7"><div class="row g-3">
-            <div class="col-sm-6 reveal"><article class="warranty-card"><span class="warranty-icon"><i class="bi bi-shield-check"></i></span><p class="car-make">BMW</p><h3>New vehicle limited warranty</h3><p>Typical new-vehicle coverage: 4 years / 50,000 miles. Confirm eligibility and terms with our team.</p><a href="#contact" class="text-link">Learn more <i class="bi bi-arrow-right"></i></a></article></div>
-            <div class="col-sm-6 reveal"><article class="warranty-card"><span class="warranty-icon"><i class="bi bi-shield-check"></i></span><p class="car-make">AUDI</p><h3>Factory-backed protection</h3><p>Typical new-vehicle coverage: 4 years / 50,000 miles. Ask us about vehicle-specific coverage.</p><a href="#contact" class="text-link">Learn more <i class="bi bi-arrow-right"></i></a></article></div>
-            <div class="col-sm-6 reveal"><article class="warranty-card"><span class="warranty-icon"><i class="bi bi-shield-check"></i></span><p class="car-make">MERCEDES-BENZ</p><h3>Assured from day one</h3><p>Typical new-vehicle coverage: 4 years / 50,000 miles. Terms vary by vehicle and model year.</p><a href="#contact" class="text-link">Learn more <i class="bi bi-arrow-right"></i></a></article></div>
-            <div class="col-sm-6 reveal"><article class="warranty-card"><span class="warranty-icon"><i class="bi bi-shield-check"></i></span><p class="car-make">HYUNDAI</p><h3>Industry-leading coverage</h3><p>Coverage varies across components, model years, and first-owner status. We'll help you understand it.</p><a href="#contact" class="text-link">Learn more <i class="bi bi-arrow-right"></i></a></article></div>
+          <div class="col-lg-7"><div class="row g-3" id="warranty-list" aria-live="polite">
+            <div class="col-12 text-center content-loading"><span class="spinner-border spinner-border-sm me-2" role="status"></span>Loading warranty schemes…</div>
           </div></div>
         </div>
       </div>
@@ -197,10 +169,8 @@
     <section class="section-padding finance-section" id="finance">
       <div class="container">
         <div class="section-heading text-center reveal"><p class="eyebrow">A PLAN THAT FITS</p><h2>Make it <span>yours.</span></h2><p>Flexible ways to get behind the wheel. Illustrative figures only; final terms depend on lender approval.</p></div>
-        <div class="row g-4 mt-3 justify-content-center">
-          <div class="col-md-6 col-lg-4 reveal"><article class="finance-card"><p class="eyebrow">THE CLASSIC</p><h3>Drive away</h3><div class="installment"><small>Illustrative from</small><strong>$689<span>/mo</span></strong></div><ul><li><i class="bi bi-check2"></i> Example down payment: $8,000</li><li><i class="bi bi-check2"></i> Example APR: 6.9%</li><li><i class="bi bi-check2"></i> Select luxury sedans</li></ul><a href="#contact" class="btn btn-outline-dark w-100">Explore this plan <i class="bi bi-arrow-right ms-1"></i></a></article></div>
-          <div class="col-md-6 col-lg-4 reveal"><article class="finance-card finance-featured"><span class="finance-badge">POPULAR CHOICE</span><p class="eyebrow">THE OPEN ROAD</p><h3>Room to roam</h3><div class="installment"><small>Illustrative from</small><strong>$829<span>/mo</span></strong></div><ul><li><i class="bi bi-check2"></i> Example down payment: $10,000</li><li><i class="bi bi-check2"></i> Example APR: 7.2%</li><li><i class="bi bi-check2"></i> SUVs & versatile favorites</li></ul><a href="#contact" class="btn btn-gold w-100">Explore this plan <i class="bi bi-arrow-right ms-1"></i></a></article></div>
-          <div class="col-md-6 col-lg-4 reveal"><article class="finance-card"><p class="eyebrow">THE NEXT CHAPTER</p><h3>Electrify your drive</h3><div class="installment"><small>Illustrative from</small><strong>$579<span>/mo</span></strong></div><ul><li><i class="bi bi-check2"></i> Example down payment: $7,500</li><li><i class="bi bi-check2"></i> Example APR: 5.9%</li><li><i class="bi bi-check2"></i> Select electric vehicles</li></ul><a href="#contact" class="btn btn-outline-dark w-100">Explore this plan <i class="bi bi-arrow-right ms-1"></i></a></article></div>
+        <div class="row g-4 mt-3 justify-content-center" id="finance-list" aria-live="polite">
+          <div class="col-12 text-center content-loading"><span class="spinner-border spinner-border-sm me-2" role="status"></span>Loading finance plans…</div>
         </div>
         <p class="finance-disclaimer text-center">Examples are for illustration only, not an offer of credit. Actual payments, rates, eligibility, taxes and fees vary. All financing is subject to lender approval and applicable terms.</p>
       </div>
@@ -209,12 +179,8 @@
     <section class="gallery-section section-padding" id="gallery">
       <div class="container">
         <div class="section-heading d-flex flex-column flex-md-row justify-content-between align-items-md-end reveal"><div><p class="eyebrow">A CLOSER LOOK</p><h2>Driven by <span>details.</span></h2></div><p class="heading-side-copy">A glimpse of the lines, places and moments that make the drive.</p></div>
-        <div class="gallery-grid mt-4">
-          <a href="#cars" class="gallery-item gallery-tall reveal"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85" alt="Silver Porsche sports car" loading="lazy"><span>PERFORMANCE, IN FORM</span></a>
-          <a href="#cars" class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85" alt="Luxury car detail" loading="lazy"><span>CRAFTED TO INSPIRE</span></a>
-          <a href="#cars" class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=900&q=85" alt="Elegant premium car" loading="lazy"><span>THE PERFECT ARRIVAL</span></a>
-          <a href="#cars" class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=85" alt="Automotive design in the city" loading="lazy"><span>MADE FOR THE MOMENT</span></a>
-          <a href="#cars" class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85" alt="Modern car driving on an open road" loading="lazy"><span>FIND YOUR OPEN ROAD</span></a>
+        <div class="gallery-grid mt-4" id="gallery-list" aria-live="polite">
+          <div class="gallery-loading content-loading"><span class="spinner-border spinner-border-sm me-2" role="status"></span>Loading gallery…</div>
         </div>
       </div>
     </section>
@@ -241,9 +207,9 @@
             <div class="col-md-6"><label for="contact-email" class="form-label">Email address *</label><input type="email" class="form-control" id="contact-email" name="email" autocomplete="email" required><div class="invalid-feedback">Please enter a valid email address.</div></div>
             <div class="col-12"><label for="contact-phone" class="form-label">Phone number</label><input type="tel" class="form-control" id="contact-phone" name="phone" autocomplete="tel" pattern="[0-9+().\-\s]{7,20}"><div class="invalid-feedback">Please enter a valid phone number.</div></div>
             <div class="col-12"><label for="contact-message" class="form-label">What are you looking for? *</label><textarea class="form-control" id="contact-message" name="message" rows="4" required minlength="10"></textarea><div class="invalid-feedback">Please add a little more detail (at least 10 characters).</div></div>
-            <div class="col-12"><button type="submit" class="btn btn-gold">Send your enquiry <i class="bi bi-arrow-up-right ms-2"></i></button></div>
+            <div class="col-12"><button type="submit" class="btn btn-gold" id="contact-submit">Send your enquiry <i class="bi bi-arrow-up-right ms-2"></i></button></div>
           </div>
-          <div class="form-feedback alert alert-success mt-3 mb-0" id="form-feedback" role="status" aria-live="polite" hidden>Thank you for your enquiry. Your email app will open so you can send it to our team.</div>
+            <div class="form-feedback alert mt-3 mb-0" id="form-feedback" role="status" aria-live="polite" hidden></div>
         </form></div>
       </div></div>
     </section>
@@ -267,6 +233,13 @@
     <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content car-modal-content">
       <div class="modal-header"><div><p class="eyebrow mb-1" id="car-modal-make">CARRIO SELECT</p><h2 class="modal-title" id="carModalTitle">Vehicle details</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
       <div class="modal-body"><div class="row g-4"><div class="col-md-6"><img id="car-modal-image" class="modal-car-image" alt=""><p id="car-modal-description" class="mt-3 mb-0"></p></div><div class="col-md-6"><p class="modal-price" id="car-modal-price"></p><h3 class="modal-spec-heading">Specifications</h3><dl class="modal-specs" id="car-modal-specs"></dl><h3 class="modal-spec-heading">Features</h3><ul class="modal-features" id="car-modal-features"></ul><p class="dealer-location"><i class="bi bi-geo-alt me-1"></i> Available to view at Carrio Motors, Beverly Hills, CA.</p><a href="#contact" class="btn btn-gold w-100" data-bs-dismiss="modal">Enquire about this car <i class="bi bi-arrow-up-right ms-1"></i></a></div></div></div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl"><div class="modal-content gallery-modal-content">
+      <div class="modal-header"><h2 class="modal-title" id="galleryModalTitle">Carrio Motors gallery</h2><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body p-0"><img id="gallery-modal-image" class="gallery-modal-image" alt=""></div>
     </div></div>
   </div>
 

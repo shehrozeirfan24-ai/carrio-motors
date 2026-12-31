@@ -1,0 +1,26 @@
+[
+  {
+    "brand": "BMW",
+    "title": "New vehicle limited warranty",
+    "description": "Typical new-vehicle coverage is 4 years / 50,000 miles. Confirm eligibility and exact terms for your vehicle.",
+    "icon": "bi-shield-check"
+  },
+  {
+    "brand": "Audi",
+    "title": "Factory-backed protection",
+    "description": "Typical new-vehicle coverage is 4 years / 50,000 miles. Ask our team to check vehicle-specific coverage.",
+    "icon": "bi-shield-check"
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "title": "Assured from day one",
+    "description": "Typical new-vehicle coverage is 4 years / 50,000 miles. Terms vary by vehicle and model year.",
+    "icon": "bi-shield-check"
+  },
+  {
+    "brand": "Hyundai",
+    "title": "Manufacturer coverage",
+    "description": "Coverage varies across components, model years and first-owner status. Our team can help explain your options.",
+    "icon": "bi-shield-check"
+  }
+]

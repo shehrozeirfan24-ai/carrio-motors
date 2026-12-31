@@ -1,0 +1,28 @@
+[
+  {
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=85",
+    "alt": "Porsche sports car on a scenic road",
+    "caption": "PERFORMANCE, IN FORM",
+    "tall": true
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1100&q=85",
+    "alt": "Luxury car detail in dramatic light",
+    "caption": "CRAFTED TO INSPIRE"
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1100&q=85",
+    "alt": "Elegant premium car",
+    "caption": "THE PERFECT ARRIVAL"
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1100&q=85",
+    "alt": "Automotive design in the city",
+    "caption": "MADE FOR THE MOMENT"
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1100&q=85",
+    "alt": "Modern car on an open road",
+    "caption": "FIND YOUR OPEN ROAD"
+  }
+]

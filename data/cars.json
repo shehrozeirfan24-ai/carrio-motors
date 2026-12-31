@@ -1,0 +1,200 @@
+[
+  {
+    "id": "bmw530",
+    "brand": "BMW",
+    "model": "5 Series 530i",
+    "price": "$58,400",
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=85",
+    "tag": "EDITOR'S PICK",
+    "category": "Luxury",
+    "engine": "2.0L turbocharged inline-4",
+    "horsepower": 255,
+    "transmission": "8-speed automatic",
+    "description": "An executive sedan with composed power, intuitive technology and the unmistakable balance of a BMW.",
+    "specifications": {
+      "Engine": "2.0L turbocharged inline-4",
+      "Power": "255 hp",
+      "Transmission": "8-speed automatic",
+      "Drivetrain": "Rear-wheel drive",
+      "Seating": "5 passengers",
+      "Category": "Luxury sedan"
+    },
+    "features": ["BMW Curved Display", "Driver assistance", "Premium audio", "Connected services"]
+  },
+  {
+    "id": "audirs5",
+    "brand": "Audi",
+    "model": "RS 5 Sportback",
+    "price": "$79,900",
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=85",
+    "tag": "PERFORMANCE",
+    "category": "Sports",
+    "engine": "2.9L twin-turbo V6",
+    "horsepower": 444,
+    "transmission": "8-speed Tiptronic",
+    "description": "Sculpted Sportback design and thrilling V6 performance come together in a remarkably versatile grand tourer.",
+    "specifications": {
+      "Engine": "2.9L twin-turbo V6",
+      "Power": "444 hp",
+      "Transmission": "8-speed Tiptronic",
+      "Drivetrain": "quattro all-wheel drive",
+      "Seating": "5 passengers",
+      "Category": "Performance coupe"
+    },
+    "features": ["quattro AWD", "Virtual Cockpit", "Sport differential", "RS sport seats"]
+  },
+  {
+    "id": "mercedesgle",
+    "brand": "Mercedes-Benz",
+    "model": "GLE 450 4MATIC",
+    "price": "$69,500",
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=85",
+    "tag": "NEW ARRIVAL",
+    "category": "SUV",
+    "engine": "3.0L turbo inline-6",
+    "horsepower": 375,
+    "transmission": "9-speed automatic",
+    "description": "An elegant, capable SUV pairing generous comfort and intelligent technology with confident all-wheel-drive performance.",
+    "specifications": {
+      "Engine": "3.0L turbo inline-6",
+      "Power": "375 hp",
+      "Transmission": "9-speed automatic",
+      "Drivetrain": "4MATIC all-wheel drive",
+      "Seating": "5 passengers",
+      "Category": "Luxury SUV"
+    },
+    "features": ["MBUX multimedia", "Panoramic roof", "Driver assistance", "AIRMATIC available"]
+  },
+  {
+    "id": "jeepgrand",
+    "brand": "Jeep",
+    "model": "Grand Cherokee",
+    "price": "$40,800",
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=85",
+    "tag": "GO FURTHER",
+    "category": "Family",
+    "engine": "3.6L V6",
+    "horsepower": 293,
+    "transmission": "8-speed automatic",
+    "description": "Confident capability and everyday comfort make this SUV ready for school runs, road trips and everything between.",
+    "specifications": {
+      "Engine": "3.6L V6",
+      "Power": "293 hp",
+      "Transmission": "8-speed automatic",
+      "Drivetrain": "Rear-wheel / 4x4 available",
+      "Seating": "5 passengers",
+      "Category": "Midsize SUV"
+    },
+    "features": ["Available 4x4", "Uconnect touchscreen", "Adaptive cruise control", "Flexible cargo space"]
+  },
+  {
+    "id": "porsche911",
+    "brand": "Porsche",
+    "model": "911 Carrera",
+    "price": "$114,400",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85",
+    "tag": "PURE THRILL",
+    "category": "Sports",
+    "engine": "3.0L twin-turbo flat-six",
+    "horsepower": 388,
+    "transmission": "8-speed PDK dual-clutch",
+    "description": "An iconic sports car with unmistakable proportions, precise handling and a richly engaging everyday character.",
+    "specifications": {
+      "Engine": "3.0L twin-turbo flat-six",
+      "Power": "388 hp",
+      "Transmission": "8-speed PDK dual-clutch",
+      "Drivetrain": "Rear-wheel drive",
+      "Seating": "4 passengers",
+      "Category": "Sports car"
+    },
+    "features": ["Sport Chrono available", "Porsche Communication Management", "Adaptive suspension", "Driver-focused cockpit"]
+  },
+  {
+    "id": "ioniq5",
+    "brand": "Hyundai",
+    "model": "IONIQ 5 Limited",
+    "price": "$52,600",
+    "image": "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=1200&q=85",
+    "tag": "ELECTRIC",
+    "category": "Family",
+    "engine": "Dual-motor electric",
+    "horsepower": 320,
+    "transmission": "Single-speed",
+    "description": "Distinctive electric design, quick charging and a spacious lounge-like interior make every journey feel fresh.",
+    "specifications": {
+      "Engine": "Dual-motor electric",
+      "Power": "320 hp",
+      "Transmission": "Single-speed",
+      "Drivetrain": "All-wheel drive",
+      "Seating": "5 passengers",
+      "Category": "Electric crossover"
+    },
+    "features": ["Ultra-fast charging", "Vehicle-to-load", "Panoramic vision roof", "Highway Driving Assist"]
+  },
+  {
+    "id": "suzukijimny",
+    "brand": "Suzuki",
+    "model": "Jimny",
+    "price": "$29,990",
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=85",
+    "tag": "ADVENTURE READY",
+    "category": "SUV",
+    "engine": "1.5L inline-4",
+    "horsepower": 101,
+    "transmission": "4-speed automatic",
+    "description": "Compact dimensions and capable four-wheel drive bring an adventurous spirit to city streets and trails alike.",
+    "specifications": {
+      "Engine": "1.5L inline-4",
+      "Power": "101 hp",
+      "Transmission": "4-speed automatic",
+      "Drivetrain": "Part-time 4WD",
+      "Seating": "4 passengers",
+      "Category": "Compact SUV"
+    },
+    "features": ["ALLGRIP PRO 4WD", "Hill descent control", "Compact turning radius", "Trail-ready design"]
+  },
+  {
+    "id": "kiaev6",
+    "brand": "Kia",
+    "model": "EV6 GT-Line",
+    "price": "$54,900",
+    "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1200&q=85",
+    "tag": "ELECTRIC",
+    "category": "Luxury",
+    "engine": "Dual-motor electric",
+    "horsepower": 320,
+    "transmission": "Single-speed",
+    "description": "A bold electric crossover blending long-distance confidence, rapid charging and a refined modern cabin.",
+    "specifications": {
+      "Engine": "Dual-motor electric",
+      "Power": "320 hp",
+      "Transmission": "Single-speed",
+      "Drivetrain": "All-wheel drive",
+      "Seating": "5 passengers",
+      "Category": "Electric crossover"
+    },
+    "features": ["800V ultra-fast charging", "Highway Driving Assist", "Dual panoramic displays", "Vehicle-to-load"]
+  },
+  {
+    "id": "mghs",
+    "brand": "MG",
+    "model": "HS Trophy",
+    "price": "$36,400",
+    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1200&q=85",
+    "tag": "FAMILY FAVORITE",
+    "category": "Family",
+    "engine": "1.5L turbocharged inline-4",
+    "horsepower": 168,
+    "transmission": "7-speed dual-clutch",
+    "description": "A generously equipped family SUV offering a confident drive, inviting cabin and thoughtful everyday versatility.",
+    "specifications": {
+      "Engine": "1.5L turbocharged inline-4",
+      "Power": "168 hp",
+      "Transmission": "7-speed dual-clutch",
+      "Drivetrain": "Front-wheel drive",
+      "Seating": "5 passengers",
+      "Category": "Family SUV"
+    },
+    "features": ["Panoramic sunroof", "MG Pilot driver assistance", "Dual-screen cockpit", "Flexible cargo space"]
+  }
+]

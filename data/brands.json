@@ -1,0 +1,42 @@
+[
+  {
+    "name": "BMW",
+    "logo": "https://cdn.simpleicons.org/bmw/1C69D4",
+    "description": "Precision engineering and confident performance."
+  },
+  {
+    "name": "Audi",
+    "logo": "https://cdn.simpleicons.org/audi/BB0A21",
+    "description": "Progressive design with quattro capability."
+  },
+  {
+    "name": "Mercedes-Benz",
+    "logo": "https://cdn.simpleicons.org/mercedesbenz/000000",
+    "description": "Refined comfort and thoughtful innovation."
+  },
+  {
+    "name": "Hyundai",
+    "logo": "https://cdn.simpleicons.org/hyundai/002C5F",
+    "description": "Modern mobility shaped around everyday life."
+  },
+  {
+    "name": "Jeep",
+    "logo": "https://cdn.simpleicons.org/jeep/000000",
+    "description": "Adventure-ready capability and versatility."
+  },
+  {
+    "name": "Suzuki",
+    "logo": "https://cdn.simpleicons.org/suzuki/E60012",
+    "description": "Practical engineering with an adventurous spirit."
+  },
+  {
+    "name": "Kia",
+    "logo": "https://cdn.simpleicons.org/kia/05141F",
+    "description": "Distinctive design and forward-thinking technology."
+  },
+  {
+    "name": "MG",
+    "logo": "https://cdn.simpleicons.org/mg/CC0000",
+    "description": "Contemporary style with everyday value."
+  }
+]

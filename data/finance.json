@@ -1,0 +1,32 @@
+[
+  {
+    "eyebrow": "THE CLASSIC",
+    "title": "Drive away",
+    "monthly": "$689",
+    "downPayment": "$8,000",
+    "apr": "6.9%",
+    "for": "Select luxury sedans",
+    "badge": "",
+    "featured": false
+  },
+  {
+    "eyebrow": "THE OPEN ROAD",
+    "title": "Room to roam",
+    "monthly": "$829",
+    "downPayment": "$10,000",
+    "apr": "7.2%",
+    "for": "SUVs & versatile favorites",
+    "badge": "POPULAR CHOICE",
+    "featured": true
+  },
+  {
+    "eyebrow": "THE NEXT CHAPTER",
+    "title": "Electrify your drive",
+    "monthly": "$579",
+    "downPayment": "$7,500",
+    "apr": "5.9%",
+    "for": "Select electric vehicles",
+    "badge": "",
+    "featured": false
+  }
+]
